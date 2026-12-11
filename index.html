@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusSwap - Your Campus, Your Marketplace</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h1>Your campus. <span class="accent">Your marketplace.</span></h1>
+        <p>Buy and sell used textbooks, past papers, calculators, lab coats, and hostel items with students on campus.</p>
+        <div class="search-box">
+          <input type="search" id="search-input" placeholder="Try IS1101 or calculator">
+          <button type="button" id="search-btn" class="btn btn-primary">Search</button>
+        </div>
+      </section>
+
+      <div class="chips" id="category-chips">
+        <button type="button" class="chip active" data-cat="All">All</button>
+        <button type="button" class="chip" data-cat="Books">Books</button>
+        <button type="button" class="chip" data-cat="Past papers">Past papers</button>
+        <button type="button" class="chip" data-cat="Lab gear">Lab gear</button>
+        <button type="button" class="chip" data-cat="Electronics">Electronics</button>
+        <button type="button" class="chip" data-cat="Hostel stuff">Hostel stuff</button>
+        <button type="button" class="chip" data-cat="Other">Other</button>
+      </div>
+
+      <div class="filters-bar">
+        <select id="filter-faculty">
+          <option value="">All faculties</option>
+          <option value="Computing">Computing</option>
+          <option value="Applied Sciences">Applied Sciences</option>
+          <option value="Management Studies">Management Studies</option>
+          <option value="Technology">Technology</option>
+          <option value="Social Sciences & Languages">Social Sciences & Languages</option>
+          <option value="Agricultural Sciences">Agricultural Sciences</option>
+          <option value="Geomatics">Geomatics</option>
+          <option value="Medicine">Medicine</option>
+        </select>
+
+        <select id="filter-condition">
+          <option value="">Any condition</option>
+          <option value="New">New</option>
+          <option value="Like new">Like new</option>
+          <option value="Used">Used</option>
+        </select>
+
+        <input type="number" id="filter-min" placeholder="Min Rs." min="0">
+        <input type="number" id="filter-max" placeholder="Max Rs." min="0">
+
+        <select id="filter-sort">
+          <option value="newest">Newest first</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+
+      <section id="listings-grid" class="listings-grid"></section>
+      <div id="empty-msg" class="card empty-state hidden">No items found.</div>
+
+      <section class="about-section" id="about">
+        <div>
+          <h2 class="section-heading">About <span class="accent">CampusSwap</span></h2>
+          <div class="card about-intro">
+            <p><strong>The problem:</strong> Students often buy new textbooks or lab gear for just one semester, while seniors have old items they cannot easily sell in busy WhatsApp groups.</p>
+            <p><strong>Our solution:</strong> CampusSwap gives university students one simple place to search by course code, post free ads, and meet safely on campus.</p>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-heading">How it <span class="accent">works</span></h2>
+          <div class="steps-grid">
+            <div class="card info-card">
+              <span class="step-num">Step 1</span>
+              <h3>Post it</h3>
+              <p>Sign in with your university email, upload a photo, and add the course code and price.</p>
+            </div>
+            <div class="card info-card">
+              <span class="step-num">Step 2</span>
+              <h3>Find it</h3>
+              <p>Search by course code or filter by faculty, category, and price to find what you need.</p>
+            </div>
+            <div class="card info-card">
+              <span class="step-num">Step 3</span>
+              <h3>Meet on campus</h3>
+              <p>Contact the seller on WhatsApp, check the item on campus, and pay cash when you meet.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="vm-grid">
+          <div class="card info-card">
+            <h3>Vision</h3>
+            <p>To be the go-to student marketplace across Sri Lankan campuses.</p>
+          </div>
+          <div class="card info-card">
+            <h3>Mission</h3>
+            <p>To make student life cheaper and greener by helping students reuse what others no longer need, through a safe and easy online marketplace.</p>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-heading">Common <span class="accent">questions</span></h2>
+          <div class="faq-grid">
+            <div class="card info-card">
+              <h3>Is it free?</h3>
+              <p>Yes, posting ads is free. Sellers can also mark an ad as featured for Rs. 150 (demo) so it stays at the top.</p>
+            </div>
+            <div class="card info-card">
+              <h3>How do I pay?</h3>
+              <p>You meet the seller on campus and pay cash directly when collecting the item.</p>
+            </div>
+            <div class="card info-card">
+              <h3>Is it safe?</h3>
+              <p>Only students with a valid @std.sab.ac.lk email can create accounts and post listings here.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
