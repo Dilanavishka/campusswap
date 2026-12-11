@@ -86,7 +86,7 @@ const SAMPLE_ADS = [
     phone: "0763456704",
     sellerName: "Dinithi",
     status: "available",
-    photoBase64: "assets/LAB COAT.jpg",
+    photoBase64: "assest/ LAB COAT.jpg",
     featured: false,
     createdAt: 1765435600000
   },
