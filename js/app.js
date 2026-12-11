@@ -22,7 +22,7 @@ const SAMPLE_ADS = [
     phone: "0712345603",
     sellerName: "Kasun",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Cal.jpg",
     featured: true,
     createdAt: 1765450000000
   },
@@ -38,7 +38,7 @@ const SAMPLE_ADS = [
     phone: "0774567810",
     sellerName: "Nimali",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Paper pack.jpg",
     featured: false,
     createdAt: 1765446400000
   },
@@ -54,7 +54,7 @@ const SAMPLE_ADS = [
     phone: "0771234501",
     sellerName: "Tharindu",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Textbook.jpg",
     featured: true,
     createdAt: 1765442800000
   },
@@ -70,7 +70,7 @@ const SAMPLE_ADS = [
     phone: "0771234502",
     sellerName: "Hiruni",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Past paper .jpg",
     featured: false,
     createdAt: 1765439200000
   },
@@ -86,7 +86,7 @@ const SAMPLE_ADS = [
     phone: "0763456704",
     sellerName: "Dinithi",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/LAB COAT.jpg",
     featured: false,
     createdAt: 1765435600000
   },
@@ -102,7 +102,7 @@ const SAMPLE_ADS = [
     phone: "0774567805",
     sellerName: "Sahan",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Jug .jpg",
     featured: false,
     createdAt: 1765432000000
   },
@@ -118,7 +118,7 @@ const SAMPLE_ADS = [
     phone: "0705678906",
     sellerName: "Kavindi",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Fan.jpg",
     featured: false,
     createdAt: 1765428400000
   },
@@ -134,7 +134,7 @@ const SAMPLE_ADS = [
     phone: "0776789007",
     sellerName: "Chathura",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Financial Accounting with International Financial Reporting Standards(5th edition)Weygandt, Kimmel.jpg",
     featured: false,
     createdAt: 1765424800000
   },
@@ -150,7 +150,7 @@ const SAMPLE_ADS = [
     phone: "0717890108",
     sellerName: "Pasindu",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Arduino uno starter kit.jpg",
     featured: true,
     createdAt: 1765421200000
   },
@@ -166,7 +166,7 @@ const SAMPLE_ADS = [
     phone: "0758901209",
     sellerName: "Malith",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/surveying drawing instrument box .jpg",
     featured: false,
     createdAt: 1765417600000
   },
@@ -182,7 +182,7 @@ const SAMPLE_ADS = [
     phone: "0779012310",
     sellerName: "Senuri",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Past mcq.jpg",
     featured: false,
     createdAt: 1765414000000
   },
@@ -198,7 +198,7 @@ const SAMPLE_ADS = [
     phone: "0771122312",
     sellerName: "Dilshan",
     status: "available",
-    photoBase64: "",
+    photoBase64: "assets/Graph book.jpg",
     featured: false,
     createdAt: 1765410400000
   }
